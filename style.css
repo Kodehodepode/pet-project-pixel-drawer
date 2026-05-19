@@ -1,0 +1,29 @@
+td {
+    width: 20px;
+    height: 20px;
+    border: 1px solid lightgrey;
+}
+
+#preview td {
+    width: 2px;
+    height: 2px;
+    border: none;
+}
+
+td.current {
+    outline: 4px solid black;
+    outline-offset: 2px;
+}
+
+table {
+    /* Tabeller har som standard et gap imellom celler, som er litt vel stort, og kan fjernes med border-collapse */
+    border-collapse: collapse;
+    margin: auto;
+}
+
+body {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}

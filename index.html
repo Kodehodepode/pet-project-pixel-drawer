@@ -4,6 +4,16 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Document</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="dom-generation.js" defer></script>
+        <script src="user-interaction.js" defer></script>
     </head>
-    <body></body>
+    <body>
+        <table id="preview"></table>
+
+        <table id="palette"></table>
+
+        <!-- Draggable settes til false for å unngå at dra-og-slipp oppførsel forstyrrer muse-hendelser i javascript -->
+        <table draggable="false" id="pixels"></table>
+    </body>
 </html>
