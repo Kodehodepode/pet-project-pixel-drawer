@@ -7,13 +7,19 @@
         <link rel="stylesheet" href="style.css" />
         <script src="dom-generation.js" defer></script>
         <script src="user-interaction.js" defer></script>
+        <script src="preview-generation.js" defer></script>
     </head>
     <body>
-        <table id="preview"></table>
+        <main>
+            <header>
+                <h1>Pixel drawer</h1>
+                <table id="preview"></table>
+            </header>
 
-        <table id="palette"></table>
+            <table id="palette"></table>
 
-        <!-- Draggable settes til false for å unngå at dra-og-slipp oppførsel forstyrrer muse-hendelser i javascript -->
-        <table draggable="false" id="pixels"></table>
+            <!-- Draggable settes til false for å unngå at dra-og-slipp oppførsel forstyrrer muse-hendelser i javascript -->
+            <table draggable="false" id="pixels"></table>
+        </main>
     </body>
 </html>

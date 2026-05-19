@@ -1,3 +1,10 @@
+* {
+    box-sizing: border-box;
+}
+html {
+    height: 100%;
+}
+
 td {
     width: 20px;
     height: 20px;
@@ -5,11 +12,14 @@ td {
 }
 
 #preview td {
-    width: 2px;
-    height: 2px;
+    width: 4px;
+    height: 4px;
     border: none;
 }
-
+#preview {
+    outline: 4px solid lightgrey;
+    outline-offset: 2px;
+}
 td.current {
     outline: 4px solid black;
     outline-offset: 2px;
@@ -18,12 +28,24 @@ td.current {
 table {
     /* Tabeller har som standard et gap imellom celler, som er litt vel stort, og kan fjernes med border-collapse */
     border-collapse: collapse;
-    margin: auto;
 }
 
 body {
-    padding: 40px;
+    display: grid;
+    grid-template-columns: auto;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+main {
     display: flex;
     flex-direction: column;
     gap: 40px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
